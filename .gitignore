@@ -1,0 +1,10 @@
+# .NET Core
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.log
+appsettings.Development.json
+*.db
+*.sqlite
